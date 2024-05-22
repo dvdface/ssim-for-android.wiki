@@ -1,4 +1,4 @@
-### how to build for android by android-ndk
+#### how to build for android by android-ndk
 
 1. create a Android.mk in project root dir, have following content
 ```
