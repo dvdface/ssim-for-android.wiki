@@ -12,8 +12,8 @@ include $(BUILD_EXECUTABLE)
 ```
 
 2. run ndk-build command in the project root directory to build project
-`ndk-build APP_BUILD_SCRIPT=Android.mk NDK_PROJECT_PATH=.`
+```ndk-build APP_BUILD_SCRIPT=Android.mk NDK_PROJECT_PATH=.```
 
 3. artifacts are under following directory
 
-`<project root>/libs/`
+```<project root>/libs/```
